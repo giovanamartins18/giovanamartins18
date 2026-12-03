@@ -1,75 +1,113 @@
+&#x20;\<div align="center">
 
-<!-- HEADER -->
-<h1 align="center">Olá, eu sou a Giovana Martins 👋</h1>
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=180&section=header&text=Welcome%20to%20my%20profile&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=2563EB\&height=180\&section=header\&text=Welcome%20to%20my%20profile\&fontSize=34\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)"/>
 
-<p align="center">
-  <strong>Front-End Developer</strong>
-</p>
+\<img src="[https://readme-typing-svg.herokuapp.com?font=Georgia&size=23&duration=3000&pause=1000&color=93C5FD&center=true&vCenter=true&width=600&lines=Hi%2C+I](https://readme-typing-svg.herokuapp.com?font=Georgia\&size=23\&duration=3000\&pause=1000\&color=93C5FD\&center=true\&vCenter=true\&width=600\&lines=Hi%2C+I)'m+Giovana+%F0%9F%92%99;Advanced+Developer;HTML+%7C+CSS+%7C+JavaScript;Turning+ideas+into+reality+%E2%9C%A8"/>
 
-<p align="center">
-  Desenvolvendo experiências digitais com criatividade,
-  tecnologia e atenção aos detalhes.
-</p>
+# 💙 Giovana Rodrigues
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=EAEAEA&height=2&section=header" width="80%" />
-</p>
+### `✦ Developer • Creative Mind • Tech Lover ✦`
 
-<!-- ABOUT -->
-## Sobre mim
+*Building beautiful things with code and creativity.*
 
-- 💻 Desenvolvedora com foco em Front-End.
-- 🚀 Experiência e interesse em desenvolvimento web.
-- 🎨 Apaixonada por interfaces modernas e minimalistas.
-- 📚 Sempre buscando aprender e evoluir.
-- ✨ Transformando ideias em projetos digitais.
 
-<!-- TECHNOLOGIES -->
-## Tecnologias
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js"
-  />
-</p>
-
-<!-- SKILLS -->
-## Conhecimentos
-
-- HTML5 — Estruturação semântica.
-- CSS3 — Estilização, responsividade e layouts.
-- JavaScript — Interatividade e lógica de programação.
-
-<!-- GITHUB STATS -->
-## GitHub Stats
-
-<div align="center">
-  <img height="160em"
-    src="https://github-readme-stats.vercel.app/api?username=giovanamartins18&show_icons=true&hide_border=true&title_color=333333&icon_color=666666&text_color=555555&bg_color=ffffff&locale=pt-br"
-  />
-  <img height="160em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=giovanamartins18&layout=compact&hide_border=true&title_color=333333&text_color=555555&bg_color=ffffff&locale=pt-br"
-  />
-</div>
-
-<!-- CONTRIBUTIONS -->
-## Contribuições
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=giovanamartins18&bg_color=ffffff&color=555555&line=999999&point=333333&area=true&hide_border=true" width="100%" />
-</p>
-
-<!-- CONTACT -->
-## Contato
-
-<p align="left">
-  <a href="https://github.com/giovanamartins18">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  </a>
-</p>
+\</div>
 
 ---
 
-<p align="center">
-  <sub>Feito com dedicação por Giovana Martins ♡</sub>
-</p>
+## 🦋 About Me
+
+```javascript
+const giovana = {
+    name: "Giovana Rodrigues",
+    role: "Advanced Developer",
+    focus: "Web Development",
+    languages: [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+    ],
+    interests: [
+        "Frontend Development",
+        "UI/UX Design",
+        "Creative Coding",
+        "Technology"
+    ],
+    mindset: "Keep learning, keep creating ✨"
+};
+
+console.log("Welcome to my profile! 💙");
+```
+
+- 💙 Passionate about technology and development.
+- 💻 Creating modern and interactive web experiences.
+- 🎨 Exploring design, creativity and user experience.
+- ✨ Always improving my coding skills.
+
+---
+
+## 💎 Tech Stack
+
+\<div align="center">
+
+### Languages
+
+\<img src="[https://skillicons.dev/icons?i=html,css,js&theme=dark](https://skillicons.dev/icons?i=html,css,js\&theme=dark)" />
+
+### Tools & Technologies
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,figma,npm&theme=dark](https://skillicons.dev/icons?i=git,github,vscode,figma,npm\&theme=dark)" />
+
+\</div>
+
+---
+
+## 🌌 GitHub Statistics
+
+\<div align="center">
+
+\<img height="165em" src="[https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&icon_color=93C5FD&text_color=DBEAFE](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&icon_color=93C5FD\&text_color=DBEAFE)"/>
+
+\<img height="165em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=60A5FA&text_color=DBEAFE](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=60A5FA\&text_color=DBEAFE)"/>
+
+\</div>
+
+---
+
+## 🪼 Featured Projects
+
+\<div align="center">
+
+\<a href="[https://github.com/SEU_USUARIO/NOME_DO_PROJETO](https://github.com/SEU_USUARIO/NOME_DO_PROJETO)">
+\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO&repo=NOME_DO_PROJETO&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/pin/?username=SEU_USUARIO\&repo=NOME_DO_PROJETO\&theme=tokyonight\&hide_border=true)"/>
+\</a>
+
+\</div>
+
+---
+
+## 💌 Connect With Me
+
+\<div align="center">
+
+\<a href="[https://github.com/SEU_USUARIO](https://github.com/SEU_USUARIO)"> \<img src="[https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=93C5FD](https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge\&logo=github\&logoColor=93C5FD)"/> \</a>
+
+\<a href="[https://www.linkedin.com/in/SEU_LINKEDIN](https://www.linkedin.com/in/SEU_LINKEDIN)"> \<img src="[https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-2563EB?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\<a href="mailto\:SEU_EMAIL"> \<img src="[https://img.shields.io/badge/Email-60A5FA?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-60A5FA?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💙 Thank you for visiting my profile!
+
+*“Creativity is intelligence having fun.”*
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=2563EB\&height=100\&section=footer)"/>
+
+\</div>
 
