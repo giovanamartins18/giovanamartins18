@@ -1,8 +1,3 @@
-&#x20;\<div align="center">
-
-\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=2563EB&height=180&section=header&text=Welcome%20to%20my%20profile&fontSize=34&fontColor=ffffff&animation=fadeIn&fontAlignY=35](https://capsule-render.vercel.app/api?type=waving\&color=2563EB\&height=180\&section=header\&text=Welcome%20to%20my%20profile\&fontSize=34\&fontColor=ffffff\&animation=fadeIn\&fontAlignY=35)"/>
-
-\<img src="[https://readme-typing-svg.herokuapp.com?font=Georgia&size=23&duration=3000&pause=1000&color=93C5FD&center=true&vCenter=true&width=600&lines=Hi%2C+I](https://readme-typing-svg.herokuapp.com?font=Georgia\&size=23\&duration=3000\&pause=1000\&color=93C5FD\&center=true\&vCenter=true\&width=600\&lines=Hi%2C+I)'m+Giovana+%F0%9F%92%99;Advanced+Developer;HTML+%7C+CSS+%7C+JavaScript;Turning+ideas+into+reality+%E2%9C%A8"/>
 
 # 💙 Giovana Rodrigues
 
